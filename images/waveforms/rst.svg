@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="145" viewBox="0 0 960 145"><rect width="960" height="145" rx="9" fill="#111b29"/><g font-family="DejaVu Sans, Arial, sans-serif" fill="#ecf5fc"><text x="15" y="22" font-size="15" font-weight="bold">rst</text>
+<path d="M55 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="55" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">0</text>
+<path d="M101.57894736842105 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="101.57894736842105" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">10</text>
+<path d="M148.1578947368421 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="148.1578947368421" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">20</text>
+<path d="M194.73684210526315 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="194.73684210526315" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">30</text>
+<path d="M241.31578947368422 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="241.31578947368422" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">40</text>
+<path d="M287.89473684210526 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="287.89473684210526" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">50</text>
+<path d="M334.4736842105263 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="334.4736842105263" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">60</text>
+<path d="M381.05263157894734 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="381.05263157894734" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">70</text>
+<path d="M427.63157894736844 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="427.63157894736844" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">80</text>
+<path d="M474.2105263157895 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="474.2105263157895" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">90</text>
+<path d="M520.7894736842105 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="520.7894736842105" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">100</text>
+<path d="M567.3684210526316 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="567.3684210526316" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">110</text>
+<path d="M613.9473684210526 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="613.9473684210526" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">120</text>
+<path d="M660.5263157894736 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="660.5263157894736" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">130</text>
+<path d="M707.1052631578947 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="707.1052631578947" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">140</text>
+<path d="M753.6842105263158 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="753.6842105263158" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">150</text>
+<path d="M800.2631578947369 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="800.2631578947369" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">160</text>
+<path d="M846.8421052631579 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="846.8421052631579" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">170</text>
+<path d="M893.421052631579 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="893.421052631579" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">180</text>
+<path d="M940 35 V100" stroke="#35465b" stroke-width="0.8"/><text x="940" y="119" font-size="11" text-anchor="middle" fill="#b5c7d8">190</text>
+<text x="498" y="137" font-size="11" fill="#b5c7d8" text-anchor="middle">Simulation time (ns)</text>
+<text x="39" y="49" font-size="12" fill="#b5c7d8">1</text><text x="39" y="92" font-size="12" fill="#b5c7d8">0</text>
+<path d="M55 45 H101.57894736842105 V88 H800.2631578947369 V45 H846.8421052631579 V88 H940" fill="none" stroke="#5ce094" stroke-width="2.3" stroke-linejoin="round"/>
+</g></svg>

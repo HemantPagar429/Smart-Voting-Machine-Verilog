@@ -79,6 +79,8 @@ This earlier screenshot documents the initial prototype, before the four-vote li
 
 ### Waveform explanation
 
+For separate timing diagrams and brief explanations of all ten signals, see **[Waveforms.md](Waveforms.md)**.
+
 | Waveform | What to observe |
 | --- | --- |
 | clk | A rising edge every 10 ns. |
