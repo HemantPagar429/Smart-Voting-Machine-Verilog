@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1510" height="510" viewBox="0 0 1510 510">
+<defs>
+  <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#34536d"/></marker>
+  <marker id="clockArrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#ae6c2c"/></marker>
+  <marker id="resetArrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#a43857"/></marker>
+</defs>
+<rect width="1510" height="510" rx="16" fill="#fff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#17304c">
+<text x="34" y="42" font-size="27" font-weight="bold">Smart Voting Machine — RTL Architecture</text>
+<text x="34" y="68" font-size="15" fill="#566b81">Corrected implementation · four reusable IP blocks · maximum 4 accepted votes</text>
+<!-- boxes -->
+<g stroke-width="1.6">
+<rect x="30" y="165" width="150" height="70" rx="9" fill="#f3f6f9" stroke="#9bafc1"/>
+<rect x="30" y="99" width="150" height="42" rx="8" fill="#f3f6f9" stroke="#9bafc1"/>
+<rect x="30" y="278" width="150" height="43" rx="8" fill="#f3f6f9" stroke="#9bafc1"/>
+<rect x="225" y="156" width="180" height="111" rx="12" fill="#deedff" stroke="#5688bc"/>
+<rect x="465" y="178" width="86" height="70" rx="9" fill="#f3f6f9" stroke="#7d96ad"/>
+<rect x="628" y="156" width="174" height="111" rx="12" fill="#e1f3e8" stroke="#62a47a"/>
+<rect x="899" y="156" width="177" height="111" rx="12" fill="#fff1cf" stroke="#c6a34a"/>
+<rect x="1171" y="156" width="174" height="111" rx="12" fill="#eee4fa" stroke="#a383bd"/>
+</g>
+<g font-size="14" text-anchor="middle">
+<text x="105" y="193" font-weight="bold">candidate[3:0]</text><text x="105" y="215">D3 D2 D1 D0</text>
+<text x="105" y="125" font-weight="bold">sel[1:0]</text>
+<text x="105" y="304" font-weight="bold">en_global</text>
+<text x="315" y="180" fill="#365e8a">IP BLOCK 1</text><text x="315" y="211" font-size="17" font-weight="bold">4:1 Multiplexer</text><text x="315" y="237">Select one bit</text>
+<text x="508" y="208" font-size="16" font-weight="bold">AND</text><text x="508" y="229" font-size="12">vote enable</text>
+<text x="715" y="180" fill="#397a50">IP BLOCK 2</text><text x="715" y="211" font-size="17" font-weight="bold">2:4 Decoder</text><text x="715" y="237">One-hot code</text>
+<text x="987" y="180" fill="#896a16">IP BLOCK 3</text><text x="987" y="211" font-size="17" font-weight="bold">Vote Register</text><text x="987" y="237">4 D flip-flops</text>
+<text x="1258" y="180" fill="#735096">IP BLOCK 4</text><text x="1258" y="207" font-size="17" font-weight="bold">Vote Counter</text><text x="1258" y="231">8-bit saturating</text><text x="1258" y="249">Limit = 4</text>
+</g>
+<!-- signal interconnections -->
+<g stroke="#34536d" stroke-width="2" fill="none" marker-end="url(#arrow)">
+<path d="M180 200H225"/>
+<path d="M180 120H315V156"/>
+<path d="M315 120H715V156"/>
+<path d="M405 212H465"/>
+<path d="M180 300H508V248"/>
+<path d="M551 212H628"/>
+<path d="M802 212H899"/>
+<path d="M1076 212H1171"/>
+<path d="M1345 194H1482"/>
+<path d="M1345 241H1482"/>
+</g>
+<circle cx="315" cy="120" r="3.5" fill="#34536d"/>
+<g font-size="12" text-anchor="middle" fill="#34536d">
+<text x="203" y="191">4 bits</text>
+<text x="500" y="110">selection (2 bits)</text>
+<text x="435" y="202">mux_out</text>
+<text x="590" y="202">en</text>
+<text x="850" y="190">decoder_out</text><text x="850" y="203">[3:0]</text>
+<text x="1123" y="190">register_out</text><text x="1123" y="203">[3:0]</text>
+<text x="1415" y="184" font-weight="bold">count[7:0]</text>
+<text x="1415" y="210">0–4 votes</text>
+<text x="1415" y="232" font-weight="bold">max_vote</text>
+<text x="1415" y="258">count == 4</text>
+</g>
+<!-- clock / reset distribution -->
+<g stroke-width="2" fill="none" stroke-dasharray="7 5">
+<path d="M180 366H960V267" stroke="#ae6c2c" marker-end="url(#clockArrow)"/>
+<path d="M960 366H1231V267" stroke="#ae6c2c" marker-end="url(#clockArrow)"/>
+<path d="M180 416H1015V267" stroke="#a43857" marker-end="url(#resetArrow)"/>
+<path d="M1015 416H1284V267" stroke="#a43857" marker-end="url(#resetArrow)"/>
+</g>
+<circle cx="960" cy="366" r="3.5" fill="#ae6c2c"/><circle cx="1015" cy="416" r="3.5" fill="#a43857"/>
+<text x="30" y="362" font-size="15" font-weight="bold" fill="#ae6c2c">clk</text><text x="30" y="379" font-size="12" fill="#566b81">Positive-edge clock</text>
+<text x="30" y="412" font-size="15" font-weight="bold" fill="#a43857">rst</text><text x="30" y="429" font-size="12" fill="#566b81">Active-high async reset</text>
+<rect x="30" y="455" width="1450" height="34" rx="8" fill="#f3f6f9"/>
+<text x="47" y="477" font-size="13" fill="#34536d">Decoder enable = mux_out AND en_global. The register captures a one-hot vote; the counter increments on the following rising edge unless max_vote is high.</text>
+</g>
+</svg>

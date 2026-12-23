@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="430" viewBox="0 0 1080 430">
+<rect width="1080" height="430" rx="15" fill="white"/>
+<g font-family="DejaVu Sans, Arial" fill="#17304c">
+<text x="34" y="38" font-size="25" font-weight="bold">Expected total vote count</text>
+<text x="34" y="63" font-size="14" fill="#566b81">Derived from testbench timing and supplied GTKWave capture</text>
+<path d="M70 335 H1020" stroke="#dbe4ec"/><text x="50" y="340" font-size="14" text-anchor="end">0</text>
+<path d="M70 277 H1020" stroke="#dbe4ec"/><text x="50" y="282" font-size="14" text-anchor="end">1</text>
+<path d="M70 219 H1020" stroke="#dbe4ec"/><text x="50" y="224" font-size="14" text-anchor="end">2</text>
+<path d="M70 161 H1020" stroke="#dbe4ec"/><text x="50" y="166" font-size="14" text-anchor="end">3</text>
+<path d="M70 103 H1020" stroke="#dbe4ec"/><text x="50" y="108" font-size="14" text-anchor="end">4</text>
+<path d="M70 96 V335" stroke="#e1e8ef" stroke-dasharray="4 4"/><text x="70" y="358" font-size="13" text-anchor="middle">0</text>
+<path d="M195 96 V335" stroke="#e1e8ef" stroke-dasharray="4 4"/><text x="195" y="358" font-size="13" text-anchor="middle">25</text>
+<path d="M345 96 V335" stroke="#e1e8ef" stroke-dasharray="4 4"/><text x="345" y="358" font-size="13" text-anchor="middle">55</text>
+<path d="M495 96 V335" stroke="#e1e8ef" stroke-dasharray="4 4"/><text x="495" y="358" font-size="13" text-anchor="middle">85</text>
+<path d="M645 96 V335" stroke="#e1e8ef" stroke-dasharray="4 4"/><text x="645" y="358" font-size="13" text-anchor="middle">115</text>
+<path d="M795 96 V335" stroke="#e1e8ef" stroke-dasharray="4 4"/><text x="795" y="358" font-size="13" text-anchor="middle">145</text>
+<path d="M870 96 V335" stroke="#e1e8ef" stroke-dasharray="4 4"/><text x="870" y="358" font-size="13" text-anchor="middle">160</text>
+<path d="M1020 96 V335" stroke="#e1e8ef" stroke-dasharray="4 4"/><text x="1020" y="358" font-size="13" text-anchor="middle">190</text>
+<path d="M70 335 H195 V277 H345 V219 H495 V161 H645 V103 H870 V335 H1020" fill="none" stroke="#17805d" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="195" cy="277" r="5" fill="#17805d"/><text x="203" y="264" font-size="14">A counted</text>
+<circle cx="345" cy="219" r="5" fill="#17805d"/><text x="353" y="206" font-size="14">B counted</text>
+<circle cx="495" cy="161" r="5" fill="#17805d"/><text x="503" y="148" font-size="14">C counted</text>
+<circle cx="645" cy="103" r="5" fill="#17805d"/><text x="653" y="90" font-size="14">D counted</text>
+<circle cx="795" cy="103" r="7" fill="white" stroke="#b34545" stroke-width="3"/><text x="795" y="133" font-size="14" text-anchor="middle" fill="#b34545">5th rejected</text><text x="881" y="322" font-size="14">Reset</text><text x="545" y="390" font-size="15" text-anchor="middle">Simulation time (ns)</text><text transform="translate(20 215) rotate(-90)" font-size="15" text-anchor="middle">Accepted votes</text></g></svg>
